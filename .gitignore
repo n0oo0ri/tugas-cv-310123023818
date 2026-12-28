@@ -1,0 +1,31 @@
+# Lingkungan dan cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.uji-*/
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Model, log dan keluaran lokal
+*.pt
+*.log
+/eksperimen/
+/runs/
+/*_conf*.csv
+
+# Materi rekaman dan paket LMS
+/.arsip-lokal/
+/.pptwork/
+/Presentasi/
+/Panduan_Rekaman.html
+/pengumpulan/
+*.zip
+/siapkan_paket.py
+
+# Tinjau izin dan data pribadi sebelum publikasi
+/foto/
+/hasil/
+/bukti/
+/jurnal_*.pdf
